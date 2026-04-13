@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Eman 🤍</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(to bottom, #fbeff2, #ffffff);
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+    height: 100vh;
+    width: 100%;
+    text-align: center;
+    padding: 60px 30px;
+    box-sizing: border-box;
+    animation: fade 1s ease;
+}
+
+.active {
+    display: block;
+}
+
+@keyframes fade {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+h1 {
+    font-size: 2.2em;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2em;
+    color: #555;
+    max-width: 500px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 40px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #d9a5b3;
+    color: white;
+    font-size: 0.95em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c48a9a;
+}
+
+/* Envelope */
+.envelope {
+    width: 180px;
+    height: 110px;
+    background: #e6b7c1;
+    margin: 40px auto;
+    position: relative;
+    border-radius: 8px;
+}
+
+.envelope:before {
+    content: "";
+    position: absolute;
+    top: -55px;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 90px solid transparent;
+    border-right: 90px solid transparent;
+    border-bottom: 55px solid #e6b7c1;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Slide 1 -->
+<div class="slide active">
+    <h1>Happy Birthday, Eman 🤍</h1>
+    <p>A small surprise… just for you.</p>
+    <button onclick="nextSlide()">Open</button>
+</div>
+
+<!-- Slide 2 -->
+<div class="slide">
+    <h1>Hey you,</h1>
+    <p>
+    Not every bond needs closeness in distance—  
+    some just feel like home, no matter how far.
+    </p>
+    <button onclick="nextSlide()">Next</button>
+</div>
+
+<!-- Slide 3 -->
+<div class="slide">
+    <h1>You matter.</h1>
+    <p>
+    In ways I don’t always say,  
+    but I always feel.
+    </p>
+    <button onclick="nextSlide()">Next</button>
+</div>
+
+<!-- Slide 4 -->
+<div class="slide">
+    <h1>The little things…</h1>
+    <p>
+    Our random talks, late replies, silly laughs—  
+    they mean more to me than they seem.
+    </p>
+    <button onclick="nextSlide()">Next</button>
+</div>
+
+<!-- Slide 5 -->
+<div class="slide">
+    <h1>I wrote something for you…</h1>
+    <p>Not perfect, just honest.</p>
+    <div class="envelope"></div>
+    <button onclick="nextSlide()">Open Letter</button>
+</div>
+
+<!-- Slide 6 -->
+<div class="slide">
+    <h1>Dear Eman,</h1>
+    <p>
+    I don’t say this often,  
+    but having you in my life makes it softer, calmer… better.<br><br>
+
+    Even with the distance,  
+    you’ve never felt far.<br><br>
+
+    There’s something rare about you—  
+    the kind of presence that stays, even in silence.<br><br>
+
+    And I’m really grateful for that.
+    </p>
+    <button onclick="nextSlide()">Next</button>
+</div>
+
+<!-- Slide 7 -->
+<div class="slide">
+    <h1>🤍</h1>
+    <p>
+    I hope this year brings you  
+    quiet happiness, genuine smiles,  
+    and everything your heart deserves.<br><br>
+
+    Always here, always yours.
+    </p>
+
+    <h2 style="margin-top:30px; color:#777;">— Laiba</h2>
+</div>
+
+<script>
+let current = 0;
+let slides = document.querySelectorAll(".slide");
+
+function nextSlide() {
+    slides[current].classList.remove("active");
+    current++;
+    if (current < slides.length) {
+        slides[current].classList.add("active");
+    }
+}
+</script>
+
+</body>
+</html>
